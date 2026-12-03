@@ -45,6 +45,13 @@ dio/
 ├── 03_analise_dados_excel_copilot/
 ├── 04_computacao_em_nuvem/
 ├── 05_machine_learning/
+├── pandas/
+│   ├── dados/
+│   │   ├── produtos.csv
+│   │   └── vendas.csv
+│   ├── gerar_dados.py
+│   ├── projeto_pandas.ipynb
+│   └── roadmap.md
 └── README.md
 ```
 
@@ -59,6 +66,16 @@ dio/
 | 03 | [Análise de Dados com Excel e Copilot](./03_analise_dados_excel_copilot/) | 🔒 Em breve |
 | 04 | [Computação em Nuvem](./04_computacao_em_nuvem/) | 🔒 Em breve |
 | 05 | [Machine Learning](./05_machine_learning/) | 🔒 Em breve |
+
+---
+
+## 🐼 Projetos
+
+| Projeto | Descrição | Status |
+|---------|-----------|--------|
+| [Pandas — Manipulação de dados](./pandas/) | Notebook com as principais funcionalidades do pandas, usando dados de vendas de uma loja: leitura, seleção, filtros, valores faltantes, agrupamentos, junção de tabelas, datas e gráficos | 🔄 Em andamento |
+
+Acompanhe o progresso seção por seção no [roadmap do projeto](./pandas/roadmap.md).
 
 ---
 
@@ -78,6 +95,8 @@ dio/
 ## 🛠️ Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -97,6 +116,21 @@ cd dio
 # Execute qualquer script Python
 python 01_python/03_condicionais_repeticao.py
 ```
+
+### Projeto pandas
+
+```bash
+# Entre na pasta do projeto
+cd pandas
+
+# Instale as bibliotecas
+pip install pandas matplotlib ipykernel
+
+# Gere os dados de exemplo (cria a pasta dados/ com os arquivos .csv)
+python gerar_dados.py
+```
+
+Depois, abra o `projeto_pandas.ipynb` no VSCode (com a extensão Jupyter) ou no Jupyter Notebook.
 
 ---
 
