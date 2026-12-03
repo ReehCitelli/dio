@@ -67,8 +67,8 @@ dio/
 | | Curso | Nível | Status |
 |---|-------|-------|--------|
 | ✅ | Introdução a Banco de Dados Relacionais | Intermediário | Concluído |
-| 🔄 | Introdução a Banco de Dados NoSQL | Intermediário | Em andamento |
-| 🔒 | Fundamentos de ETL com Python | Intermediário | Em breve |
+| ✅ | Introdução a Banco de Dados NoSQL | Intermediário | Concluído |
+| 🔄 | Fundamentos de ETL com Python | Intermediário | Em andamento |
 | 🔒 | Desafios de Projetos: Crie Um Portfólio Vencedor | Básico | Em breve |
 | 🔒 | Explorando IA Generativa em um Pipeline de ETL com Python | Avançado | Em breve |
 | 🔒 | Praticando Fundamentos de ETL com Python | Básico | Em breve |
