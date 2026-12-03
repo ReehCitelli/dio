@@ -1,0 +1,201 @@
+id_venda,data,id_produto,quantidade,cliente,cidade,pagamento
+1,2026-11-24,4,2,Carla,Campinas,Pix
+2,2026-02-22,1,1,Bruno,Ribeirão Preto,Pix
+3,2026-04-22,9,2,Iara,São Paulo,
+4,2026-08-03,1,2,Gabi,São Paulo,Cartão
+5,2026-06-24,6,1,Bruno,Santos,Pix
+6,2026-07-14,5,1,Hugo,Campinas,Cartão
+7,2026-10-02,5,5,Fábio,Campinas,Cartão
+8,2026-10-23,4,3,Bruno,São Paulo,
+9,2026-04-30,6,2,Fábio,Campinas,Cartão
+10,2026-07-01,2,5,Carla,São Paulo,Boleto
+11,2026-10-01,5,5,Diego,São Paulo,Pix
+12,2026-06-16,7,3,Bruno,,Pix
+13,2026-04-19,8,4,Hugo,Ribeirão Preto,Boleto
+14,2026-03-15,9,5,Elisa,Santos,Pix
+15,2026-10-27,4,2,Iara,Sorocaba,Boleto
+16,2026-09-10,3,4,João,Campinas,Pix
+17,2026-02-02,9,3,Iara,Sorocaba,Cartão
+18,2026-01-06,5,3,Bruno,Campinas,Boleto
+19,2026-05-31,5,5,Carla,Sorocaba,
+20,2026-09-17,9,5,Diego,Campinas,Boleto
+21,2026-03-20,9,1,João,Santos,Pix
+22,2026-06-15,5,2,Ana,Sorocaba,Pix
+23,2026-05-04,8,1,Iara,Ribeirão Preto,Pix
+24,2026-03-06,3,3,Iara,São Paulo,Boleto
+25,2026-11-07,4,3,Gabi,Sorocaba,Pix
+26,2026-11-29,2,2,Diego,Santos,Cartão
+27,2026-02-02,4,5,Diego,Santos,Pix
+28,2026-01-04,4,1,Ana,Campinas,Boleto
+29,2026-06-19,8,2,Iara,Campinas,Boleto
+30,2026-03-09,8,4,Diego,Ribeirão Preto,Boleto
+31,2026-02-18,7,4,Hugo,Campinas,Boleto
+32,2026-01-28,6,1,Diego,Campinas,Pix
+33,2026-04-09,7,2,Elisa,São Paulo,Boleto
+34,2026-08-25,2,1,Iara,São Paulo,Pix
+35,2026-01-08,8,4,Diego,Campinas,Pix
+36,2026-07-25,7,3,Hugo,Campinas,
+37,2026-05-27,8,2,Diego,Sorocaba,Boleto
+38,2026-06-01,9,1,Fábio,São Paulo,Pix
+39,2026-01-30,9,2,Ana,Campinas,Boleto
+40,2026-09-18,2,2,Gabi,Campinas,Pix
+41,2026-03-03,1,5,Bruno,Ribeirão Preto,Pix
+42,2026-08-03,5,2,Fábio,Ribeirão Preto,Boleto
+43,2026-05-03,5,4,Fábio,Santos,Cartão
+44,2026-02-07,2,1,Iara,Campinas,Cartão
+45,2026-04-20,2,2,Fábio,Ribeirão Preto,Cartão
+46,2026-05-26,5,5,Iara,São Paulo,Cartão
+47,2026-01-05,3,3,Bruno,Ribeirão Preto,Cartão
+48,2026-02-24,10,2,Fábio,Ribeirão Preto,Pix
+49,2026-04-15,1,1,Gabi,Santos,Boleto
+50,2026-05-22,3,3,Carla,Campinas,Pix
+51,2026-08-15,1,1,Bruno,Ribeirão Preto,Boleto
+52,2026-03-18,9,2,Gabi,Ribeirão Preto,Pix
+53,2026-03-07,6,2,Diego,Campinas,
+54,2026-02-22,3,2,Carla,Santos,Boleto
+55,2026-04-01,6,4,Diego,Sorocaba,Pix
+56,2026-05-17,1,4,Diego,São Paulo,Boleto
+57,2026-04-13,4,1,Diego,Sorocaba,Cartão
+58,2026-07-24,5,3,Iara,Santos,Cartão
+59,2026-07-24,5,2,João,,Cartão
+60,2026-05-16,6,3,Gabi,Campinas,Pix
+61,2026-11-07,4,3,Ana,Ribeirão Preto,Pix
+62,2026-08-12,4,3,Gabi,Campinas,Boleto
+63,2026-02-05,2,3,Iara,Santos,Boleto
+64,2026-06-08,5,5,Carla,Sorocaba,Cartão
+65,2026-04-09,3,5,João,Sorocaba,Boleto
+66,2026-06-04,5,2,Gabi,,Boleto
+67,2026-10-24,8,4,Diego,Ribeirão Preto,Boleto
+68,2026-09-19,2,3,Iara,Sorocaba,Boleto
+69,2026-11-21,4,3,Diego,Ribeirão Preto,Cartão
+70,2026-04-12,8,5,Bruno,,Pix
+71,2026-08-22,7,4,Gabi,Sorocaba,Boleto
+72,2026-05-05,2,4,Diego,São Paulo,
+73,2026-04-01,4,1,Hugo,Ribeirão Preto,Cartão
+74,2026-03-10,10,3,Hugo,Sorocaba,Boleto
+75,2026-11-10,3,4,Hugo,Ribeirão Preto,Cartão
+76,2026-05-13,9,4,Diego,São Paulo,Boleto
+77,2026-05-21,4,3,Fábio,Sorocaba,Pix
+78,2026-06-13,4,4,Carla,Ribeirão Preto,Pix
+79,2026-04-20,9,4,Gabi,Campinas,Cartão
+80,2026-02-01,10,1,João,São Paulo,Cartão
+81,2026-07-14,7,4,Iara,Sorocaba,Pix
+82,2026-10-07,5,4,Hugo,Ribeirão Preto,Pix
+83,2026-01-15,7,2,Hugo,Sorocaba,Cartão
+84,2026-03-07,10,5,Ana,,Boleto
+85,2026-02-12,1,3,Gabi,Sorocaba,Pix
+86,2026-06-17,7,3,Gabi,São Paulo,Cartão
+87,2026-05-10,9,1,Fábio,,Cartão
+88,2026-04-25,1,2,Diego,,Boleto
+89,2026-01-11,8,1,João,Ribeirão Preto,Pix
+90,2026-04-22,6,2,João,Sorocaba,Boleto
+91,2026-11-07,10,1,Elisa,Campinas,Pix
+92,2026-10-22,2,5,Diego,Sorocaba,Cartão
+93,2026-02-22,10,1,Fábio,Santos,Boleto
+94,2026-09-30,9,3,Ana,Sorocaba,Boleto
+95,2026-08-04,8,2,Gabi,Sorocaba,Pix
+96,2026-04-01,9,4,Hugo,Ribeirão Preto,Boleto
+97,2026-08-12,2,3,Hugo,Ribeirão Preto,Cartão
+98,2026-05-05,7,3,Ana,Sorocaba,Boleto
+99,2026-09-11,6,3,Fábio,Santos,Pix
+100,2026-05-24,1,5,Diego,Ribeirão Preto,Boleto
+101,2026-02-13,9,2,Hugo,São Paulo,Boleto
+102,2026-11-27,5,2,Gabi,,Cartão
+103,2026-05-05,8,5,Iara,Santos,Boleto
+104,2026-06-26,6,4,Elisa,Sorocaba,Boleto
+105,2026-06-06,4,3,Bruno,Santos,Pix
+106,2026-10-02,8,3,João,São Paulo,Pix
+107,2026-09-26,5,2,Fábio,Ribeirão Preto,Cartão
+108,2026-04-02,3,3,Ana,Santos,Pix
+109,2026-01-28,8,1,Ana,Ribeirão Preto,Cartão
+110,2026-10-21,6,2,Ana,Santos,Cartão
+111,2026-05-10,8,1,João,Sorocaba,Pix
+112,2026-11-19,5,1,Diego,Campinas,Pix
+113,2026-03-02,10,2,Iara,Ribeirão Preto,Cartão
+114,2026-07-14,7,3,João,Sorocaba,Cartão
+115,2026-11-14,4,2,Elisa,Campinas,Boleto
+116,2026-02-11,2,2,Ana,São Paulo,Pix
+117,2026-07-29,5,1,Diego,Sorocaba,Boleto
+118,2026-05-28,4,3,João,Santos,Boleto
+119,2026-04-12,3,3,Carla,Sorocaba,Pix
+120,2026-02-06,10,3,Hugo,Campinas,Pix
+121,2026-03-05,7,3,Iara,Sorocaba,Boleto
+122,2026-10-04,1,4,Fábio,Sorocaba,Cartão
+123,2026-11-06,10,5,Ana,Santos,Pix
+124,2026-05-18,3,4,Iara,Ribeirão Preto,Pix
+125,2026-11-30,7,4,Bruno,Sorocaba,Cartão
+126,2026-08-29,2,2,Fábio,Santos,Cartão
+127,2026-07-30,9,1,Hugo,Sorocaba,Cartão
+128,2026-02-15,7,5,Ana,Santos,Cartão
+129,2026-10-05,9,3,João,Sorocaba,Cartão
+130,2026-09-13,9,2,Elisa,Sorocaba,Pix
+131,2026-08-13,10,2,Carla,,Pix
+132,2026-06-09,2,2,Bruno,Ribeirão Preto,Pix
+133,2026-08-25,5,5,Elisa,Campinas,Boleto
+134,2026-08-01,9,2,Gabi,Sorocaba,Cartão
+135,2026-04-08,2,3,Gabi,Ribeirão Preto,Boleto
+136,2026-06-24,5,5,João,,Cartão
+137,2026-09-08,6,3,Iara,São Paulo,Cartão
+138,2026-10-06,4,5,Gabi,Sorocaba,Cartão
+139,2026-04-30,8,4,Gabi,Sorocaba,Pix
+140,2026-11-30,9,5,Fábio,,Cartão
+141,2026-02-21,1,2,Gabi,Sorocaba,Pix
+142,2026-03-21,10,4,Bruno,Campinas,Cartão
+143,2026-06-18,8,5,Ana,Ribeirão Preto,Cartão
+144,2026-11-13,5,2,Bruno,Campinas,Pix
+145,2026-08-11,8,2,Elisa,Campinas,Boleto
+146,2026-01-15,6,3,Gabi,Campinas,Cartão
+147,2026-03-16,3,2,Carla,São Paulo,Boleto
+148,2026-02-10,4,4,João,Ribeirão Preto,Cartão
+149,2026-03-15,8,3,Ana,São Paulo,Cartão
+150,2026-08-27,2,4,Fábio,Santos,Boleto
+151,2026-10-28,5,4,Elisa,Santos,Boleto
+152,2026-04-12,7,5,Fábio,Sorocaba,Cartão
+153,2026-10-22,7,3,Ana,Santos,
+154,2026-10-17,5,2,João,Campinas,Boleto
+155,2026-06-30,5,2,Bruno,São Paulo,Boleto
+156,2026-11-18,10,3,Carla,Campinas,
+157,2026-02-16,3,2,Carla,Santos,Cartão
+158,2026-10-04,3,3,Hugo,Santos,Boleto
+159,2026-06-01,3,2,Gabi,Santos,Pix
+160,2026-10-13,5,5,Bruno,Santos,
+161,2026-08-21,5,5,Gabi,Santos,Boleto
+162,2026-11-23,8,1,João,Santos,Pix
+163,2026-10-15,2,4,Elisa,Santos,Boleto
+164,2026-11-29,1,3,Hugo,Sorocaba,
+165,2026-03-01,7,4,Fábio,Campinas,Pix
+166,2026-10-04,3,4,Bruno,Sorocaba,Boleto
+167,2026-09-08,6,2,Hugo,Ribeirão Preto,
+168,2026-08-16,6,5,Fábio,São Paulo,Cartão
+169,2026-02-01,8,1,Diego,Sorocaba,Cartão
+170,2026-11-25,4,2,João,Ribeirão Preto,Pix
+171,2026-04-16,4,2,Fábio,Campinas,Boleto
+172,2026-03-17,3,5,Elisa,Ribeirão Preto,Pix
+173,2026-03-31,1,3,Diego,,Boleto
+174,2026-10-29,1,2,Gabi,Santos,Pix
+175,2026-09-27,8,3,Iara,Campinas,Boleto
+176,2026-10-31,10,1,Iara,Campinas,Cartão
+177,2026-06-04,8,4,Gabi,,Boleto
+178,2026-02-25,2,3,João,Sorocaba,Boleto
+179,2026-03-17,10,5,Fábio,Campinas,Pix
+180,2026-07-15,9,5,Gabi,Ribeirão Preto,Boleto
+181,2026-02-20,9,2,Gabi,Campinas,Boleto
+182,2026-08-20,7,4,Bruno,São Paulo,Cartão
+183,2026-06-10,6,2,Hugo,Sorocaba,Cartão
+184,2026-02-04,2,3,Carla,Campinas,Pix
+185,2026-10-12,6,1,Gabi,Campinas,Boleto
+186,2026-07-01,10,3,Fábio,Sorocaba,Boleto
+187,2026-02-23,8,2,Bruno,Ribeirão Preto,Boleto
+188,2026-06-29,5,5,Diego,Ribeirão Preto,Cartão
+189,2026-08-08,9,1,João,Ribeirão Preto,Boleto
+190,2026-05-17,5,3,Fábio,Campinas,Pix
+191,2026-01-04,7,1,Carla,São Paulo,Pix
+192,2026-11-21,4,4,Gabi,Campinas,Pix
+193,2026-08-21,6,5,João,Santos,Pix
+194,2026-02-13,10,1,Bruno,Campinas,Pix
+195,2026-05-20,10,4,Gabi,Sorocaba,Boleto
+196,2026-05-20,7,1,Elisa,São Paulo,Boleto
+197,2026-10-31,1,2,Gabi,Sorocaba,Boleto
+198,2026-11-03,4,2,Elisa,Campinas,Pix
+199,2026-05-29,7,2,Carla,,Pix
+200,2026-07-14,9,3,Bruno,Ribeirão Preto,Boleto

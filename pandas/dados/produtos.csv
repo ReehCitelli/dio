@@ -1,0 +1,11 @@
+id_produto,produto,categoria,preco
+1,Notebook,Informática,3500.0
+2,Mouse,Informática,80.0
+3,Teclado,Informática,150.0
+4,Monitor,Informática,900.0
+5,Cadeira Gamer,Móveis,1200.0
+6,Mesa de Escritório,Móveis,650.0
+7,Fone de Ouvido,Áudio,220.0
+8,Caixa de Som,Áudio,340.0
+9,Webcam,Informática,260.0
+10,Luminária LED,Móveis,95.0
