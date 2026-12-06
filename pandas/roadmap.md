@@ -1,6 +1,6 @@
 # Roadmap do projeto pandas
 
-**Progresso:** 6 de 11 seções concluídas (54,5%)
+**Progresso:** 7 de 11 seções concluídas (63,6%)
 
 Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 
@@ -12,7 +12,7 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 - [x] **4. Valores faltantes:** `isna`, `fillna`, `dropna`
 - [x] **5. Criar e transformar colunas:** operações, `map`, `apply`
 - [x] **6. Ordenar:** `sort_values`
-- [ ] **7. Agrupar:** `groupby`, `agg`
+- [x] **7. Agrupar:** `groupby`, `agg`
 - [ ] **8. Juntar tabelas:** `merge`, `concat`
 - [ ] **9. Datas:** `to_datetime`, `.dt`
 - [ ] **10. Tabela dinâmica:** `pivot_table`
@@ -62,6 +62,13 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 | 6 | `.sort_values(['a', 'b'], ascending=[True, False])` | Ordena por duas colunas, cada uma com a sua direção |
 | 6 | `.nlargest(n, 'coluna')` e `.nsmallest(n, 'coluna')` | Pegam as `n` maiores e as `n` menores linhas |
 | 6 | `.reset_index(drop=True)` | Recomeça o índice em 0 e descarta o índice antigo |
+| 7 | `.groupby('coluna')['valor'].sum()` | Soma a coluna em cada grupo (também `mean` e `size`) |
+| 7 | `.agg(['sum', 'mean', 'count'])` | Faz várias contas de uma vez |
+| 7 | `.agg(nome=('coluna', 'conta'))` | Várias contas, com nomes nas colunas do resultado |
+| 7 | `.groupby(['a', 'b'])` | Agrupa por duas colunas (uma lista dentro do `groupby`) |
+| 7 | `.reset_index()` e `as_index=False` | Transformam o resultado do `groupby` em tabela comum |
+| 7 | `.round(2)` | Arredonda o resultado (fica fora do `agg`) |
+| 7 | `dropna=False` | Inclui o grupo dos valores em branco no `groupby` |
 
 ## Conceitos que apareceram
 
@@ -73,6 +80,7 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 - **Tabela nova:** `dropna`, `fillna`, `rename` e `drop` não alteram o original. Para guardar o resultado, atribua a uma variável.
 - **`map` com dicionário:** o que não está no dicionário vira `NaN`.
 - **Índice ao ordenar:** o índice acompanha a linha. Depois do `sort_values`, `loc[0]` e `iloc[0]` trazem vendas diferentes, e o `reset_index(drop=True)` faz os dois voltarem a coincidir.
+- **Groupby:** separa as linhas em grupos, calcula em cada um e junta o resultado numa tabela, com o nome do grupo no índice. Ele **ignora os brancos** da coluna de agrupamento, a menos que use `dropna=False`.
 
 ## O que foi descoberto nos dados
 
@@ -90,5 +98,9 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 | Vendas de faixa de valor **Baixa** | 62 | 31,0% | 5 |
 | Maior venda: venda 41 (Bruno, Notebook, 5 unidades) | R$ 17.500,00 | | 6 |
 | Menor venda | R$ 80,00 | | 6 |
+| Faturamento total | R$ 403.040,00 | | 7 |
+| Cidade que mais vendeu: Sorocaba | R$ 101.830,00 | | 7 |
+| Produto que mais faturou: Notebook | R$ 140.000,00 | | 7 |
+| Linhas que o `groupby('cidade')` conta sem `dropna=False` | 186 | 93,0% | 7 |
 
-*Fonte: saídas do notebook (Seções 1, 4, 5 e 6), com o arquivo `dados/vendas.csv` gerado por `gerar_dados.py`.*
+*Fonte: saídas do notebook (Seções 1, 4, 5, 6 e 7), com o arquivo `dados/vendas.csv` gerado por `gerar_dados.py`.*
