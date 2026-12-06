@@ -58,6 +58,10 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 | 5 | `.str.upper()` | Aplica funções de texto na coluna inteira |
 | 5 | `.rename(columns={...})` e `.drop(columns=[...])` | Renomeia e remove colunas (devolvem tabela nova) |
 | 5 | `.copy()` | Faz uma cópia independente da tabela |
+| 6 | `.sort_values('coluna')` | Ordena pela coluna (crescente é o padrão; `ascending=False` inverte) |
+| 6 | `.sort_values(['a', 'b'], ascending=[True, False])` | Ordena por duas colunas, cada uma com a sua direção |
+| 6 | `.nlargest(n, 'coluna')` e `.nsmallest(n, 'coluna')` | Pegam as `n` maiores e as `n` menores linhas |
+| 6 | `.reset_index(drop=True)` | Recomeça o índice em 0 e descarta o índice antigo |
 
 ## Conceitos que apareceram
 
@@ -68,6 +72,7 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 - **Máscara:** uma condição que dá `True` ou `False` para cada linha. O filtro mantém só as linhas `True`.
 - **Tabela nova:** `dropna`, `fillna`, `rename` e `drop` não alteram o original. Para guardar o resultado, atribua a uma variável.
 - **`map` com dicionário:** o que não está no dicionário vira `NaN`.
+- **Índice ao ordenar:** o índice acompanha a linha. Depois do `sort_values`, `loc[0]` e `iloc[0]` trazem vendas diferentes, e o `reset_index(drop=True)` faz os dois voltarem a coincidir.
 
 ## O que foi descoberto nos dados
 
@@ -83,5 +88,7 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 | Vendas de faixa de valor **Alta** | 57 | 28,5% | 5 |
 | Vendas de faixa de valor **Média** | 81 | 40,5% | 5 |
 | Vendas de faixa de valor **Baixa** | 62 | 31,0% | 5 |
+| Maior venda: venda 41 (Bruno, Notebook, 5 unidades) | R$ 17.500,00 | | 6 |
+| Menor venda | R$ 80,00 | | 6 |
 
-*Fonte: saídas do notebook (Seções 1, 4 e 5), com o arquivo `dados/vendas.csv` gerado por `gerar_dados.py`.*
+*Fonte: saídas do notebook (Seções 1, 4, 5 e 6), com o arquivo `dados/vendas.csv` gerado por `gerar_dados.py`.*
