@@ -1,17 +1,17 @@
 # Roadmap do projeto pandas
 
-**Progresso:** 1 de 11 seções concluídas (9,1%)
+**Progresso:** 6 de 11 seções concluídas (54,5%)
 
 Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 
 ## Seções
 
 - [x] **1. Ler e explorar os dados:** `read_csv`, `head`, `tail`, `shape`, `info`, `describe`, `value_counts`
-- [ ] **2. Selecionar colunas e linhas:** `loc`, `iloc`
-- [ ] **3. Filtrar:** condições, `isin`, `query`
-- [ ] **4. Valores faltantes:** `isna`, `fillna`, `dropna`
-- [ ] **5. Criar e transformar colunas:** operações, `map`, `apply`
-- [ ] **6. Ordenar:** `sort_values`
+- [x] **2. Selecionar colunas e linhas:** `loc`, `iloc`
+- [x] **3. Filtrar:** condições, `isin`, `query`
+- [x] **4. Valores faltantes:** `isna`, `fillna`, `dropna`
+- [x] **5. Criar e transformar colunas:** operações, `map`, `apply`
+- [x] **6. Ordenar:** `sort_values`
 - [ ] **7. Agrupar:** `groupby`, `agg`
 - [ ] **8. Juntar tabelas:** `merge`, `concat`
 - [ ] **9. Datas:** `to_datetime`, `.dt`
@@ -40,22 +40,48 @@ Para atualizar, troque `[ ]` por `[x]` quando terminar uma seção.
 | 1 | `.info()` | Colunas, tipos e quantos valores não estão em branco |
 | 1 | `.describe()` | Média, mínimo, máximo etc. das colunas numéricas |
 | 1 | `['coluna'].value_counts()` | Conta quantas vezes cada valor aparece |
+| 2 | `df['coluna']` | Seleciona uma coluna (Series) |
+| 2 | `df[['col1', 'col2']]` | Seleciona várias colunas (DataFrame) |
+| 2 | `.iloc[0:3]` | Seleciona linhas por posição (o último não entra) |
+| 2 | `.loc[0:3]` | Seleciona linhas por rótulo (o último entra) |
+| 2 | `.set_index('coluna')` | Usa uma coluna como rótulo das linhas |
+| 3 | `df[df['col'] > 3]` | Filtra as linhas que atendem à condição |
+| 3 | `(cond1) & (cond2)` e `(cond1) \| (cond2)` | Combina condições: E e OU |
+| 3 | `.isin([...])` | Filtra por vários valores possíveis |
+| 3 | `.query("texto")` | Escreve o filtro como texto |
+| 4 | `.isna()` e `.notna()` | Marca os valores em branco e os preenchidos |
+| 4 | `.value_counts(dropna=False)` | Conta os valores incluindo os `NaN` |
+| 4 | `.dropna()` | Descarta as linhas com branco |
+| 4 | `.fillna(valor)` | Preenche os brancos com um valor |
+| 5 | `.map(...)` | Procura valores numa Series ou troca usando um dicionário |
+| 5 | `.apply(funcao)` | Roda uma função sua em cada valor da coluna |
+| 5 | `.str.upper()` | Aplica funções de texto na coluna inteira |
+| 5 | `.rename(columns={...})` e `.drop(columns=[...])` | Renomeia e remove colunas (devolvem tabela nova) |
+| 5 | `.copy()` | Faz uma cópia independente da tabela |
 
 ## Conceitos que apareceram
 
 - **DataFrame:** a tabela inteira. Uma coluna sozinha (`vendas['cliente']`) é uma **Series**.
 - **`.shape` (sem parênteses):** é uma informação da tabela. Já `.head()` e `.info()` têm parênteses porque são ações.
 - **NaN:** como o pandas mostra um valor em branco.
+- **`loc` x `iloc`:** `loc` busca pelo **rótulo** e inclui o último valor do intervalo. `iloc` busca pela **posição** e não inclui o último.
+- **Máscara:** uma condição que dá `True` ou `False` para cada linha. O filtro mantém só as linhas `True`.
+- **Tabela nova:** `dropna`, `fillna`, `rename` e `drop` não alteram o original. Para guardar o resultado, atribua a uma variável.
+- **`map` com dicionário:** o que não está no dicionário vira `NaN`.
 
 ## O que foi descoberto nos dados
 
-| Descoberta | Valor | % das vendas | Tratada na seção |
+| Descoberta | Valor | % das vendas | Seção relacionada |
 |---|---|---|---|
 | Total de vendas (linhas) | 200 | | |
 | Colunas na tabela de vendas | 7 | | |
 | Valores em branco em `cidade` | 14 | 7,0% | 4 |
 | Valores em branco em `pagamento` | 11 | 5,5% | 4 |
+| Linhas que sobram com `dropna()` | 175 | 87,5% | 4 |
 | Coluna `data` lida como texto (`str`) | | | 9 |
-| Cliente com mais vendas: Gabi | 30 | 15,0% | |
+| Cliente com mais vendas: Gabi | 30 | 15,0% | 1 |
+| Vendas de faixa de valor **Alta** | 57 | 28,5% | 5 |
+| Vendas de faixa de valor **Média** | 81 | 40,5% | 5 |
+| Vendas de faixa de valor **Baixa** | 62 | 31,0% | 5 |
 
-*Fonte: saídas de `.shape`, `.info()` e `.value_counts()` no notebook (Seção 1, arquivo `dados/vendas.csv` gerado por `gerar_dados.py`).*
+*Fonte: saídas do notebook (Seções 1, 4 e 5), com o arquivo `dados/vendas.csv` gerado por `gerar_dados.py`.*
